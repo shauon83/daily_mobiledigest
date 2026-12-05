@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 19:53:11",
+  "last_updated": "2026-12-05 12:15:11",
   "stocks": {
     "삼성전자": {
       "price": 188800.0,
@@ -24,124 +24,124 @@
       ]
     },
     "Micron": {
-      "price": 761.1,
-      "change_pct": 5.78,
+      "price": 727.08,
+      "change_pct": -4.47,
       "trend_5d": [
-        646.95,
         690.46,
         731.58,
         719.51,
-        761.1
+        761.1,
+        727.08
       ]
     },
     "TSMC": {
-      "price": 376.05,
-      "change_pct": 1.47,
+      "price": 358.41,
+      "change_pct": -4.69,
       "trend_5d": [
-        353.34,
         365.37,
         378.32,
         370.61,
-        376.05
+        376.05,
+        358.41
       ]
     },
     "NVIDIA": {
-      "price": 150.57,
-      "change_pct": -0.76,
+      "price": 138.81,
+      "change_pct": -7.81,
       "trend_5d": [
-        150.25,
         152.31,
         156.42,
         151.72,
-        150.57
+        150.57,
+        138.81
       ]
     }
   },
   "exchange_rates": {
-    "USD/KRW": 1322.9,
-    "JPY/KRW": 8.19,
-    "EUR/KRW": 1426.3
+    "USD/KRW": 1316.39,
+    "JPY/KRW": 8.18,
+    "EUR/KRW": 1425.79
   },
   "news": [
     {
-      "text": "[AI 응답 실패] [속보] 전국 법원장들 \"재판 독립 침해하는 부당한 탄핵에 단호히 반대\" - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM0F6OGJUczc0MlR6Wm5UNGtLSktNamd3UUNQWktoeFlOaEhZSVJHWndYMG1waENIM0dOUlhUb3JlQzlpZ1hDa2QwaTZTNGJNS3ZZcG4wRFdtTXpEZEhCOE0zTTFKdFB0QTRXX0RKYmdhdGNubUpF0gF3QVVfeXFMTk5yOWF1R2l1cHQzczl2Q0hiVlMyOHdmVzBzRkszdkJ4WUxrcmpVU2hwMGpvcjZNMktoOWxYTlBCUnYyR3lWeG9hUDYxd3BmOUdxdFBLZXkyZF8tSUJHdFVKT0RadEg2d2NkaUtSRzhtX2t5Mlp6bjQ?oc=5"
+      "text": "[AI 응답 실패] 전국에 돌풍·천둥 동반 강한 비…주말 이틀간 최대 120㎜ 이상 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DVm9QUUtGcE14bzlFeHFsS3ZISlRXek13bFVLV3VlV3BfWV9hM1BCeWlPSExTek14VHZxcWU3Ml9Pb2RXbEtqRklxU0RKckdCTHIwMVYtaVZCZ9IBX0FVX3lxTE91YV90bkRSbjZ4bTBlcFc2TzRFWHpDd2p4WjFhTDRDa0swdno0OE82RlBSN2w1aVRTREgzRm9tUEhWY2l2MUhkckhfOWpzeUhFMXh5OXVIZER5eWNOc0ow?oc=5"
     },
     {
-      "text": "[AI 응답 실패] [속보] ‘평양 무인기’ 윤석열 2심 징역 23년…7년 감형 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iNGc5ZHljLWR5Ym1xaWFJUENvZFBYbEhXYmxXTUg2UE9YaFFUNzJHSkROQTh4Zk1PWTl0dTY1TVRyaWR5ajhlOWNsaGh1T3htYTlOWEtScjM0UGF5RDFSODZRLWVaQzJwZUljdjlwSm9qdw?oc=5"
+      "text": "[AI 응답 실패] 장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 野 “스펙냥이 한준호…IQ-멘사 거짓말 탐지기 도입해야” - 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hVVZkTy1HcWlNQXpnRXRTZkNhVGpHMUowbDhiazJuWklhbHdXNDAzWTl6blBKdVQtU3VYU0wwX3F3bjNUOHc0RHhXUUNuQTZPTWhEY3pyTmhhcTlLZmtCcFo0ZThralZPeWx3bXdFbWJSMDRzZ3lB0gFmQVVfeXFMUGRfRzRGeVFrZjlRRzViMTQwUmN1YkxTRGZETFNqU2VqeUs1dGFacFFWcV9FeUVLOW5wT19ZdVhLUWROOFBzZVdKX19iTUs3NXlkeENxQzhlOUVTQ0pTYlRWdXN2Y21B?oc=5"
+      "text": "[AI 응답 실패] '원광보건대 학력 누락' 한준호 행안부 장관 후보자, 중수청에 고발당해 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxT2dYOHBQVUJJMHpHUVRtUTdNLXBvWlNBZFJQblBFelNhamhDcUVwNjR2MXZSVHd1UW5LOXQ3Z0NSQWJYbXluZjMtWExHOWtxN3U0Y0NuajdwYV9ZZkZZdjlHQTNXdWVlR2RuUG5TemM2Nlh5cmpV0gF3QVVfeXFMUHZkT2pjaVBiUEppdGpYSC15NTJNeGxaN0RMOHViS2hCUW10NEl0QmdwREtvUG9HVzBnZkhHS1FfcUF6SGtibUxZUmJacDVsR014VmltT2dYdlMzbndab05jQnh0Zzh3WUZfSmJFa0c1ZGpOYU92OG8?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 내란특수본 방문한 이 대통령 “누구도 다시는 내란 꿈꿀 수 없도록 철저히 수사하라” - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0SVA1elhNUm03S2hleUhhVjFOSzZHbFZvN1NoYkhfb1VINHIyOHZtRHJsZ0ZWcnhSUmIwZHpaNmtBNExkREtpSEVHQ05YRm1QUlNYa2VZVGJIUdIBX0FVX3lxTE9GdTJfbzA4T2tzVldiS1VmakhneDM5MEhJcW9UcjFsWUxPckYxQ2FvdE5PNjJrWndhcVdZV2h2SFJTYU9FLU5PRzk4b2M3TVpndHVwb2NBc01KTzhYSnJ3?oc=5"
+      "text": "[AI 응답 실패] 법원장들 이견 없이 “탄핵 반대”... 회의 막판에 ‘단호히’ 표현 추가 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb29mNHVZWmV5MVhab0ZEZDMtR294STl6cG9sUlRYTzNQXzRCaDQ4dUljODVmWW8yNnJxa3otZjZtRldqWlFudFhnbU8xNzJSNEF2dmdudmtsQU52a3ZDcms2Nmt3Mm1XTERsZUtnaU9aRVNKSHI4M0x2SEdPM2pkbGdUVEhKbG8?oc=5"
     },
     {
-      "text": "[AI 응답 실패] “국민주권의 날 그거 참 잘 만들었다” 윤석열의 황당 궤변 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWOUJHZl9uMVl0akFsS1BfdFVLX1JhYUVwcDdkTzJNX2tWTVRUaDBRdXoyRC1DclZyUGI1TjlxSDVIcmJtZGpSZEtSYXdHUWlPa2VaTUVxcnN6ay14ZWgwR01EM2wwTTZUa3pUS3Y1WF9LdGd0?oc=5"
+      "text": "[AI 응답 실패] 이 대통령 \"청소년 일상 침투한 마약 뿌리 뽑겠다\" - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTlJCYW1yVnFleUZlV01JUE96X3lBLUFNNVVsbXQzOS0xR1k4YllxSEZ0U014S0pMWHpDRUJNQTZ6WjNTSDBLN0ZtYWJZRnFYbVJsQkxzbGFJUS05TE9sUUw4bzJ5UVE?oc=5"
+    },
+    {
+      "text": "[AI 응답 실패] 미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\" - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TQkx0UjZwbTB6d3J6blNxeWxkTmpFWlUwSTlQMXR6aVNlWDM2TnRoTnhOYmZjbXdCMjQxYm5iWkNObVNQOFo5dElnX1cwTldGYmsxZXhTQmZfXzYtNWZqcXNtVXN2VU1CZExwWUJ3cWdQWEoy0gF0QVVfeXFMUGF0MHNXeTNzVnl3MFBteVZpT3JSSThmYTZwMHVSWUxEd2VlUlUyQlRZOEhhbHNJREFrSXAtaWR5NnJmNW5LLXhxRzVQSUE4NlNvQkdtMXBUVWRhX0VTcDkwaVBsNGJ4MXZkRUdBRVBodVE0RUg?oc=5"
+    },
+    {
+      "text": "[AI 응답 실패] '北 무인기 작전' 윤석열 2심 감형…징역 30년→23년(2보) - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FNDNiNExKc1VZN05Hb0phQ0pqbWd6M0ctemdKTmt6blZuenBIQWxoWmU0Ui14d2ZlZi1TMkdTX3dLdDNrQi1mMTZNNUd0NjQ4ekVDNmRuaFVWdHJnX0RNb0MxeVM?oc=5"
     },
     {
       "text": "[AI 응답 실패] 운구차 떠난 뒤에도 발길 못 뗐다···‘눈물 속 배웅’ 세종 학교 흉기 사건 피해자 발인 - 경향신문",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IaENqX29kOXBGTHo4RlBRQ3RYUHJ0LU13N1ZXZFlibjJmOVRXbk5id0tOREZ3NzRSZW9YZnZzLXQ0V1U3amd3VTU3ZmFLN2wwLWRZcmw0amhyZ9IBX0FVX3lxTE9ERGtVZGMyWGNOT2hBbGNKYlhUVzZFNDRqa2hCUlNYazc0Y2Z4ekRpQ3djak1fQUtqYnNIdkZIbTJvODVTbkNoNERjNEQtZXdFN2xHa1FmbTZqQkZ2d0Ew?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 10년 철도망 신규사업 103.6조 역대 최대…GTX-D·E·F 담겼다(종합) - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ra2EtMTlRaU5LaXZWMVpzVEp6YzFZc2FFMmN5dTBvbU1pandyU2ZFYXh4VGttZTkwajJ0OEk1TndFazFLUzlfMGV1S0JVNkl0aXhHMEpMby1XOWs?oc=5"
+      "text": "[AI 응답 실패] ‘150억 규모 입찰방해’ 혐의 선거물품 업체 대표들 구속영장 기각 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94cUtfT2wzcHNmMlc5U05BZzJKLUtTaHd3T05IZEZmclp2N2o3NFdaYUc1T3NycDBZQUdRZTFjTFlxUkx4YnlUT0REV0xfdjlWbkNEZ2RRU1FEbTlBdmx1Z3lGa20zQ0k2OHA4RFYweGNvdw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 李 “김민석의 계엄 사전경고가 엉성한 쿠데타 서두르게 해” - 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rQlZZM2F3VFVETWZDRnVIQmcyMVNLdHRZck53TThVSTJXT0E3Y29zLTdEZy1wLWl5S1dNZkRCSHNvRm9aX0NBeTl5NkFrcjhGVFJIdENZYTJLNHljbzVwemtZbENSR29LWmt2UlhpUFZWSHRnZ3dJ0gFmQVVfeXFMUE8tZnNqU25uREZJSWI5bnZGT3FMMVd0aWtoY2F4V0RlZy14Q3lXTmxjWC15azRueFJHcTZjZHVLRTF5cGJqaTFfMzZORDl4RVltRHpaangxbGNKSXBFOWpwU0k3WVlR?oc=5"
+      "text": "[AI 응답 실패] ‘인천~서울 30분대 연결’… 2035년까지 GTX-D·E 등 철도망 확충 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX25hNmNyR2RZVmJpd1pJdlVDSGl1bFdxelJJQ3JNTkIzZzBLaERIdXY3SDhxdVZYMDBlSXdrMDIzX2JKZTg3WmVXU2NMcVB4SGlCeVk0LXpqN1UyTF9fLU5US0V2MEpjUXpuVmtOQ0N2dHBKcDRUZ2xWT0IzdEYxVXFPeXNfdw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 때아닌 봄 날씨…주말엔 여름 같은 호우 - KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMmhXNVhDbjhzOWdycFRwSmxqcFh0TC1lbEhoMXBUd01EXzNPRW1uZ0h5WGd2NVN0NTRWVFJYeXIwMDBlOWFoejJMcE5DZkVJaTVNR3NFSEdIeDA?oc=5"
+      "text": "[AI 응답 실패] \"젠슨 황, 그렇게 순진했냐\" 엘비스 생존설로 비꼰 의원...방청석 웃음 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RTm41NkZmSUVuNEZIZC11R0RxcWpOaWJmeE1tZnkzN0NETmhmRktmaUk3ankyemg0RDFYVFVYVkdaaFprWHcyX2R1YndodXVEUXRvdjRsd0RQVWkyQl8wYkFEUUhJcFdX0gFuQVVfeXFMTS1oUkw3R3NVbDJiREdIWExVdVkxdkcyZnNuV21TNVhuRFA4ZnRGdUFtZGtFdmZmN3BwZDVHRy1Dcm5zX1lwajJjNmt6TzFtdVF0RVRFN2ppdDFLdEp4Tk5RYzd1VzE2XzM1YjBNVlE?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 中, '유·무인 겸용' 신형 스텔스 전투기 개발 추진 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSHBjX2EwWUpBUk9TekFVcGl2cC1td0NURjZGVkVRTmF6VHBIdE5tMzMyZ0tWVnFuYU5Rc0NkdUJWSVNGRE5URFhWZjRkZzhPV2k1dmZnNTl4c0XSAWBBVV95cUxPWjdjNy14Z1o5ZXVnMjRvWEFCdkN4OG53OXVLNE5lMlc2NUtjbHZZMlR2QXUxelcxVEtpZUwzMU9PSlU4dVJwQ2RtNVRIMkt2eXlxVHcxTTNuektiY0dodWI?oc=5"
+      "text": "[AI 응답 실패] \"SK하이닉스, 美뉴욕주 60조 규모 낸드 공장 철회\" - 티제이비",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zZW85ZHByYW5RWXVVZGNNNTh2ZEZQZ1BHdHFmaWU5VEVUYXlTcmd5T2FpeTZPSGh4TEZaWTRkbnV2bWdCd3QyOWZOekxEdzVzcGpEb2dpbk93WTd2cW1wMFFlTGJCMU54dzB3Vw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 젠슨 황, 중국 공산당과 비공개 합의 인정 - YTN",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YU1pmVzFxcUh4WkVfaTh1d0FoOS1qRUI2Vkl1bXhabWx1R284TWdqaXc4LVlEWGtOR1ZxNDZMVkFIMGt5R203czZ3eTQ2UjdZczRmU1g2UVF4MEhBX0tiYU8yZHptYzBjZ2g2UnotVm9mS0g4cXc?oc=5"
+      "text": "[AI 응답 실패] 트럼프, ‘북-중 회담’ 질문 끊으며 “우린 만날 것”…회동 상대는 안 밝혀 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NUk5mOUdzRTd5Vl9Oa2FqSy03bmdHZkVUNmtGQ25ZRkxCOGxUcEtPeVJ6TG9MVmxCaDlQTnBHekhza3JxNlhCRVZPUWQ0SlYtZU9RMmR4VjJPelZndVRDTU9rNnBCZXRZeVNEaldvQQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치 - VOA 한국어 홈페이지",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWGJ4RXZYVlNnaGxqLWdfOGJfS2lfYWp1VHN3dkJnTDFQMGo4dmc1aXN6eWNib0Z1OXJRYTQ5ZnhrMEJGNTk4amJvanhvclRF0gFTQVVfeXFMT2ZrYXdYUG02N1ZCOGI3M3BqVi1PX2tCUHVPZFNvQVpEU3BDYWdCWmVXQnlOb0h5V1U3Qi0zMTYwcmsyQjhpSGd2UzJ6VDBmNlhmM1k?oc=5"
+      "text": "[AI 응답 실패] 한-메르코수르 무역협정 협상 5년만에 재개 결정 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdVFLcWtCYm1xYlhDME80UlRoYl93Z0dLenVONG1UeklEay12TWhBYUlMdVp3Q1NoRDR5LUtZdFFkblJheGdxd2N1dzFvTU9GeC1QZTNBOFc2VHfSAWBBVV95cUxOR2x0bFd0V1FkeWZ2YVcxbVFxN0J5SXdUSlhfRjBpblRNUXVoUUszZVM4OUcwSkttalc1SW9NLU04U3R3YWY5Nmw4djNwZVIzeHVpVElvZnFHMzFxV0N1Qnc?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 김정은, 나흘간 중국 국빈 방문 마치고 오늘 새벽 귀국 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpTEM5ckhqcHA4dmNZT01JdGhyTHM1dzUtRUJYelRxZkw3dHdUZ0dGM3NERktsOHhqUm5ER0pUZ1RoSVZGY18tbXpoei1WRmtsUVdWNnFUakJNVlJXZWZyTDVLb0Q5bkZD?oc=5"
+      "text": "[AI 응답 실패] 엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMlRhMGdkdHJEM1hBQkVWY2hnakJxaXZ6Yi1ib09uaUxfaXNTTS1sbGN2NkdxMTFrRXc2Sk1RNDhOTHRTbm5jNXpFRklVcENnUVR4Ym1sRERSYzRCRHFtekZNRWV4ZHM3SHI3YnNpNEE?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkdqMzlfM283eVl4OUlCZ25QZDZPUVc5MDUyU3E3OVlheDA0NWFwdlc1SkFXMWRyM2lDTkVCMGxMWUlMZlUxcHFobUF0VkVIMkR0Ylo5V2pkRnVQUGhJMHRGYkN1eldCdG1WNmZjdDJweldLX05tQlJwOGpKVmJxRFVB?oc=5"
+      "text": "[AI 응답 실패] 오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보) - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVlJkYi01ZDdvd1d5OWpoYlQ1V2dvZG13MEpiYlNPVWxGTURobXYydkxtU3FPOExuQ3pGMmg4UTd3SmxPWTFpSDRmNkYtUm0waVR4Y1NaV09fOEJMZzZCY2c1VUJkWC00b2lpOUdGNEw?oc=5"
+      "text": "[AI 응답 실패] 비트코인이 급락한 이유, AI가 암호 뚫을 수도 있어서라고? - 네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QNkJfT1oya0FGcVVmSVZMeDFNYnZHb0FCZG5YS2NIVGFTeEpZdHpsM0lXb0lXU0pHNTJFSk9tTVdoNS1PV2owVDVJakhyUVhsbjBSWFRjYTA?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 영상 수출 1조 달러 달성 기념! 역대급 규모 드론쇼 (Feat. 뚝섬한강공원) - 대한민국 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlI2dTNGOW9oWTMxaVJKLWFFMU9KQ284akhCVzRBci02c3VHNzExbEhNSEJ1VnVQWEpVTmJwaXBTWHlXcGNtX0hRZ2xobUpOX0ktSFVselpJdVZud2VaU2hoN1NPTURqc3NEeGtRN3hDWWdva1F4NzZfeVI1QVh4Um1feUR6YUg5SUE?oc=5"
+      "text": "[AI 응답 실패] “중국 연계 해커들, AI 활용해 미국 CIA·FBI 등 잇따라 해킹” - KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91aTRQUW1oWjRwV0R6dWprQnpnRll6b19seE15aEhMc0N1Wnk3aHpYQlp3Z0FyN1VzZkFYLU1VOHp0Wk9kTGJONWotR3YyOVpaTUluUTYzVU1TbEE?oc=5"
     },
     {
-      "text": "[AI 응답 실패] AI 암호체계 무력화 위협에 국내 보안株 줄줄이 폭등 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXFFYWlEZktacGdrajBCWkVRSjRmbi1QWTNxSnVpY3EwdkptWWpkVXVwRXowZmN4OFhfM25xUTRBOHVNR2o3SENKcEcxVWZMcXdOLThTSWdiWmFVVjlGODhRYUhITkxWeU9ta3I0eW1YanZCUUxDNmZBNDBUYm56VQ?oc=5"
+      "text": "[AI 응답 실패] \"PC 빌드 만들지마\" GTA6 PC 이식 삭제요청서에 남은 한 줄 - 게임와이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NOC05aVRiVjVnbUdtYXI0SUpUWDNGTGhRT3pBMjBac21MUzlQWWtlRXhMT2toUGVzbW5DYk5SVHM4RnhMV1lvOG55NExvbklWUEoxUEtqcmczYmR5YmJ6U2RxZldCQQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 게임피아, 액션 게임 ‘몬스터 헌터 와일즈’ 스위치 2 패키지판 발매 - PNN",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1weE5FQm5BR2xVNGlIZ1RPS3paY2lKYmczYkduSWFmWWNQZ1huaHdaUE10R2MxeEE2a0x0dy1Qejd0cENEUFdoZmxYc2U5SHpFMlZCSGlfZGFYLURKekg1TFRpanZyNGZ1?oc=5"
-    },
-    {
-      "text": "[AI 응답 실패] [화보] 나방의 풍성한 가슴털…쓰레기 소각로에 몸을 뉜 곰 - DongA Science",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nc3VDMUxfLUEyY29MVl83MnpiZEY0UFpPZjFJbXdNVThwSnVvSkRKSDRYZ2p0WG5TTjczcDdwRDlEU1pvbUxoSVlsemdneVdqNnI0Sg?oc=5"
-    },
-    {
-      "text": "[AI 응답 실패] 13년 만에 나온 GTA6 하려고 연차까지… 모든 게 빠른 시대에 ‘느림’이 통했다 - 더스쿠프",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYdDhsUzQzMTVtWUlZdU1ZWGNUdkRWRHF5UUFMbC1XR2lOek1pNWtkNk16LWdCdnNfWm1VZWhneWMwREJldzRabnB5QkdaZkFiV2tja0tLS0lFcHRPcWp2TG15alpoSnJyak42a2VR?oc=5"
+      "text": "[AI 응답 실패] 배터리 14% 늘고 카메라 가로로…갤S27 윤곽 - IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFazJZWkhyZXVVTkNwM2l3OEFld3VzOTJ1Wk01MkhXakxic252MjRQdU5fZE1scEoxSEZfMjNtby1YNzJvTjJoTmdrYlBKODYtMy1uX3J2eXgyc3dYVlg1OWZ4MmI0N3ZBcVRNbjdJNVHSAXRBVV95cUxPc0M4U3pETERYc1pBWlZhUnJLMUtWZ1E5bFY5REg3UnoyZ2VMRmlaNE1wVG4xSjZmX1hrSm14eXA2M0FLalE2dDlvX1UzMGxkazZLdlpTcWVCQmIySUJyODFGa3U0YUJBRGhyVVdzOTlTSjQ2dg?oc=5"
     }
   ],
   "english_opic": "영어 표현 데이터를 불러오지 못했습니다.",
