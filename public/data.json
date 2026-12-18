@@ -1,231 +1,150 @@
 {
-  "last_updated": "2026-12-17 10:59:46",
+  "last_updated": "2026-12-18 10:07:47",
   "stocks": {
     "삼성전자": {
-      "price": 177700.0,
-      "change_pct": 2.13,
+      "price": 179900.0,
+      "change_pct": 0.5,
       "trend_5d": [
-        175900.0,
         175500.0,
         171700.0,
         174000.0,
-        177700.0
+        179000.0,
+        179900.0
       ]
     },
     "SK하이닉스": {
-      "price": 1224000.0,
-      "change_pct": 4.08,
+      "price": 1242000.0,
+      "change_pct": 1.47,
       "trend_5d": [
-        1165000.0,
         1191000.0,
         1155000.0,
         1176000.0,
-        1224000.0
+        1224000.0,
+        1242000.0
       ]
     },
     "Micron": {
-      "price": 743.26,
-      "change_pct": 0.49,
+      "price": 801.79,
+      "change_pct": 7.87,
       "trend_5d": [
-        709.77,
         756.75,
         739.65,
-        743.26
+        743.26,
+        801.79
       ]
     },
     "TSMC": {
-      "price": 317.41,
-      "change_pct": -1.79,
+      "price": 333.4,
+      "change_pct": 5.04,
       "trend_5d": [
-        324.26,
         330.97,
         323.2,
-        317.41
+        317.41,
+        333.4
       ]
     },
     "NVIDIA": {
-      "price": 119.22,
-      "change_pct": -3.56,
+      "price": 123.28,
+      "change_pct": 3.41,
       "trend_5d": [
-        125.57,
         127.53,
         123.62,
-        119.22
+        119.22,
+        123.28
       ]
     }
   },
   "exchange_rates": {
-    "USD/KRW": 1351.59,
-    "JPY/KRW": 8.32,
-    "EUR/KRW": 1442.2
+    "USD/KRW": 1340.08,
+    "JPY/KRW": 8.28,
+    "EUR/KRW": 1437.3
   },
   "news": [
     {
-      "text": "[AI 응답 실패] 李-트럼프 4번째 회담, 핵잠 등 의제… 북미대화 논의될 수도 - 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JN0lmQmN0bmhncVNOenJRQ25ILVZlMEJDTlJ0SEY4THZucE9FdklITUNEN3E3Wl9xNEc3NDQzRWpEeFJtVlJYZnAzVGFSX1M4VnY5dlFiUTFMMXE5QmoyS0RDTi1aVndNTjBnU2MzUTNLbHpZYUY00gFmQVVfeXFMTmdlUEV0Zl9kcW9Ua3ItWFJmNktWVEt4dXFJWjUtS19OamUwRlBvLW9qZUlNOXAtOHAtZjU4RU5zNzhnZnhPOWc0Z0FmS3VTcVUtLVhnc1hxUGdpWHNsbFlwNDJQd3pB?oc=5"
+      "text": "[AI 응답 실패] [속보] 고려대 학생총회, ‘조희대 탄핵 규탄 결의안’ 가결…찬성 98.4% - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zR01NVEdReFlENGNOSWF5cjZjWTF4dGVTc2FhWlFjU2lYWDA5a1F6YmE2dUlwZHZRUFNoN1ktUVZvYVEwajJIVzlMdjJfUEVINHg5aFE4RkVONTZyQmlWdHlhWmJrMUhwVGs1cE9wcVhoQQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 수능 ‘스마트기기 활용’ 부정행위 6명... 10년간 대학 입학 못 한다 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMndpM1hyaHNuZ1JKdy1qREtIV1QwakxORkMxOHU2ZXgtRVBGRGpmbzZwRTlvODI1OTBIN0NRQnVUdDJHTmdQSlJSM1I4eW5sVGRWMUY2eHZDbGxMVElSOWhiSlQ4bF9yeV9waDJIYVhuNFZMenBBVjFyZEFBNDB3Y2VQYUp0bTQ?oc=5"
+      "text": "[AI 응답 실패] 청년들 “몰라서 탄핵 반대하는 것 아냐”…여당에 ‘쓴소리’ - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmYzhhdlFabUEwLWFkRTZYU3VPenlER1lPbmExaUhza3lySG8tUEZSbnhieGNKWW1fSnBrQm9MdklGWDBLVjVwWWFFenFVZmhNNjYtVUR1MWUwUdIBX0FVX3lxTFB4WTVEdXlRMTA5WE90WkR1cjZmU3AtSmZNZXJzTklOSWl3cWtDWXhkaHk1dDVoRDFvajBiVl9mRGkzR2hhZ285QVlyeGJxd1hKbnFQNlNMOXZaLUZsSllZ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 러트닉, ‘삼성 지분 15% 요구’ 보도 부인…김정관 장관 문자까지 공개 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQ2xzdWRBTktYMEFsUFZxTDNhS3QzQUFoVkI4Ukh3RXhpX3lsSTZuTnJ2cTd6NFFyWGhGbHZCZE5kUzhIVTR5Z1ZreUdLZjRkQ2c0bG9TcEJWcFc2NGVqcDJOODdNTVh0aE9rR1lQcw?oc=5"
+      "text": "[AI 응답 실패] 박상용 前검사 \"조작기소 특검, 도둑이 몽둥이 든 꼴… 대통령이라고 죄 지울 수 없어\" - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2x0VUNLckxsNDk0YmppaXVtTEoxa1pYUi12NGs1a0tJQmE3WDR2RE01Y25vVzdKVXZMalF5Ny1NWV9VN1JReDhJaHNZSFdOVi1qRmlRNDdISTY4cHRjcUNOdll3ME5fZHoxak02THFSa0pQTjFtRzBpZExsY0hMUEhqeGdWZjg?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 李대통령 \"K컬처가 동포에 새로운 길 열어\"…재외선거제도 개선도 속도 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Y0RNWkRpekVsMmpkX0lyZ00yQ2dhbVFWekFka1hMWl9YRVZjU3lGODc4NGZxOGotSGhsdldZX0hJUVlZOV9kalVuNGpHOUJwdTFwbmFmdXJucDVheGp4azRBQlZGLUhOS1JMX1EzUjY?oc=5"
+      "text": "[AI 응답 실패] 정성호 \"曺 탄핵 기각 땐 김민석 책임 불가피…정청래 발언은 부적절\" - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Q2dOMUo4QUVJT2JVcndPRk0yNVdTcUxhTW1zSGx1Q1ZVbEN3cFJXTUVIQ1VrQWZpZXBRWTFiR0NNX3VjLVVGb0xqUGJhSDU5S1dvVUx3eWtpMVVPRkRwMHZCOFBXZkU?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 이 대통령, 임웅순 임명안 재가…청 “한-미 회담에 외교장관 필요” - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42NUxpQ29KbS1VdTNsd0lhQ3l5Y2F4eXdFNUtJM0czMXFtdmw3N1pTeWZuZmpvbXJXaUktdWZLRkc5OHpwNjUteS0wZkxTYUpmcU9mRjdCLThleUJMY2lZcGxxUVJfRklZTUtRZkx2WVRhczcx?oc=5"
+      "text": "[AI 응답 실패] 이 대통령, 한-페루 공동건조 함정 인도 축하…“잠수함 협력도” - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX2EwZ1pRbEloNmNEaGhfVkFBMjBaZWdmVUladjE4VjhJUkFuSDJjLWhKeHQ4dmw5MXU4Snc5c0E3aUZMSXdGTmVTN3JWX3RPLTQwZEdDc1pxYi1WZUZ3TlpkV2lqNFdZSHJn?oc=5"
     },
     {
-      "text": "[AI 응답 실패] ‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+      "text": "[AI 응답 실패] 이란 “호르무즈서 유조선 폭발…’지능형 감시’ 새 단계“ - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IdkMzWi1IZ0I3TTFGLVpobU5OUFRhSjVrS2hXWlR4OExMN2N3VThFSnktZzNjbG5YQjRnbjY0em5uWWNUMkR6bUFZSVJyczRycG5jNDdDRTFwb2Q3X3B3YnJSTkRkaEE?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 사법연수원 법관교수들 \"재판 독립 위협 시도 결코 안 돼‥탄핵소추 유감\" - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPWHhlTmJMNjVUb1g4TVBIRm93ZDFhcDFTRjNSbWtBVS1ZNXF3NUx2emtqUU9oQ1UyUWhLY0FpTUNSb1V1UnpjY2VyajlCc2xBWkZzTzZXZUUzV2ZmRUdMM1pkMGd3ejd5OXdoNmtXcXQyZExYcThEc9IBeEFVX3lxTE1EOTljUGFPbjhDNHVQNUN6Q0lKVGo0RGVaOGVvUzFNOE1oTUN0MFlXYzBYNGowU0xEWUs0NEhGSU5nbE12YWdERDd0MkZsQUhxd3VXV3JmcHpja0l0STFObFNhY3dwdzhYeDRDSW5DblpwRkFkNW5OYg?oc=5"
+      "text": "[AI 응답 실패] “원서 수백곳 넣어도”…고부가 서비스 20대 취업, 2년새 17%↓ - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yLWtUb2xzVzZJc1k5SWxsc0xrSkdUTnNqejZfcENKUDNTZjVpNENWZExPbXhBZmhSM2NNeTMxZUtqX1NmNjZYdTJjbkgwVzdOUm1lQ1RmRWFUbGVvajh1UDBzUHI3bjV4ODdTWDZpLXhIQQ?oc=5"
     },
     {
       "text": "[AI 응답 실패] 한준호 행안장관, 취임사서 \"수사기관 공정성·정치적 중립성 보장\" - MBC 뉴스",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Hb3lzT3R6clN3RWxSR1dUYm41ODFMdURrcDBBc3VRV1dnaGowRTBpRkE2NlZxRHlYVHhNdW9IZjlzaFdtVXh4UEhpQk04Z3JBclQxT3VmVGRrZ3dQOTNwcnlCcC1yR2kxbUhtVUJyakV6T0tnQWFOUtIBeEFVX3lxTE83QjY2b1NFUUg1WGhYUTl4S0VCeXp4cFkza2pSeXhfb1JEbjV2RVo4d1k4UHR0UzNrZWV2NU1lRFJZWmhUYzdiOEh5bjBCNS1FRnZLN0FmZVVZYzVTQ3E1YWhEd2hjQnVtT181TUF4LTRvbmttTDlhRA?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 탄핵 역풍 커진다... 21개국 148개 대학 해외유학생도 시국선언 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEV2cURyUnlfcTg2al9ZaGp4Uk5KZjNJLTQtVVluaEM5dkZsMDJzX1R1bmFKQ2p4a1V4V1B0MXZPd1hPWm9aUU5qVXJQdy1ydk95dF9tY1dCQmxNdkJQRDZMeHN4RklGNWN0eGlpeTJVdTYyMW5wNjRlRm9qUF95TmhLX1V3QjQ?oc=5"
+      "text": "[AI 응답 실패] 주말 영하 8도 추위, 전국 또 눈·비…'화이트 크리스마스' 될까 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rOXFaWThHc29mMUxHWFI3R05HY2UwVWlQMDV5R19LQzhVYlYydFAydDBzSFY4MlJHWS15WDZ1a2JFWW56RU1zVnotX1gxdDFZVTVrU2hodUhXWmpy?oc=5"
     },
     {
-      "text": "[AI 응답 실패] ‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야” - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
+      "text": "[AI 응답 실패] 온라인서 공공기관 이전 관련 '지라시'…정부 \"사실 아냐\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CeEhzT1RzR1JNY1llR2JFckN1TVc1QkgxWVE1WE80M0xYTFRkekwxbjFYUlYxTnhSUTV3VVZ0TnlPaEx1TDdDQnBROTZHUnkwY2VxOVQ4S1ZZR03SAWBBVV95cUxNeFFYUWRaUm90NkE2N1ZOVlhjYmNFWGRpLU5lczVEZVZPRzJIVklTUWI3ZlhtYkw5RGFsSWRqOTdUTEVlUG1VVFB4RTRDT19DdHJyRVhPNEloUlhyblNaNW8?oc=5"
     },
     {
-      "text": "[AI 응답 실패] [속보] 트럼프 \"시진핑과 북한 논의했다…큰 주제는 아냐\" - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PVzFCNW4yMjRUSk1hVkJzelVUdHYwZ3RXVVN0VDBoM1YxU3JIbHJkOUduS0Q1eWk3SUhDakFDWVV4ZDBaSUhwNWRIUzdpMkwyaEk5OHRkb084dw?oc=5"
+      "text": "[AI 응답 실패] [속보] 中상무부 \"미중, 무역 휴전 합의 연장할 것\" - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jM1RKT2haUlpJejhxelp4RVZfeVhzdHN6VVpjVVdFSmxkQktkZnNWMDZST3diaEVaUFFobTVkNzVBcUx0ajVVTlUwZUlpblpsSUxQa0ctVHB6dw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 북한, 이달 들어 탄도미사일 세 차례 발사…모두 보도 안 해 - 연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJS0dpYUJWUFJDRURIZGhUSkFOZUVIeWI1RldqejhFMG1zVmo3eU9rMVh4M2JBblFxNmlPVG1xNUE1bzF1RGh6NGhJUnJRMHpyOGdPblc3X2oyYVNZejBpMXdsTnhmVlk?oc=5"
+      "text": "[AI 응답 실패] '엡스틴법' 트럼프 거부권 무력화…공화도 \"철통장악 끝났다\"(종합2보) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EdW1LX1owRXpla3ZDNXlFMHhxR25mY19MM1dhWkJ5dVpaUlpYNXhWTDVpQzctZWJXOWRYQ3FWYzdFaE8tWWZvQUl3Q2dVSjBYcDJqZ2RaSGlEZVXSAWBBVV95cUxNQ0VwU1VmVE1KNU5yWUItR2Y4dWJRZlM0aTVLMU9NTmhQRHNaYjJWY2hLZ2pnTndVa1Z1ajZ0UmtuVFNQSUExcGs2VTJzTF9neEZwRjlOeDJNeTZ4djR5bkk?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망 - VOA 한국어 홈페이지",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BU205R2tkY1FIb0kwZTIxZWc1ZlNNRG9heTlLbTU4dFY2Mkx0ZVZ1T1dZcHZjNUY4UFpaS0hzajJtb1FsRG1xYVhaeXE2MHp60gFTQVVfeXFMTXFyMl92UWI3U05rSjhaRHlFbWp0b2FmbEtLQnZKSnFWRXRYUVp1OEFxbnZJTUF0ZTNCRzdEUnJySkoyNHRlOVNUYmhLT0NNYjkwTlk?oc=5"
+      "text": "[AI 응답 실패] 젤렌스키, 트럼프 '우크라 종전 안 원해' 주장에 \"터무니없다\" - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2LW5veWYxaWoyZkh0UWRYOHNtc1JnWFFnNFBnME00bjdZckloMFE2Y0JpUFVmaEVYMFVyMmZZcDdHbmh5bHBURjZDUzRRRFhhZllzVnhWWkI5WFhkOVM0dDh2ZThnQkJ5c2R0bjJTUmhoTm5idHfSAXZBVV95cUxPTnBaUWtsVHJjZzB5WUxFMGJvaGh1ajB1QWVuTUV3aWZERFg4cTFkel8tdVBlTFlaMDlYZHVmTWZlbklFV3ctSmxLWDFXR2c4R1lzalN6U3dZaERwV2dUVDNxRXBhc1pib25nWXVCZ2VfN3dlNzRn?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 트럼프 “이란 핵 활동 재개 시 곡괭이산 타격”…이란, 해상 봉쇄 ‘즉각 해제’ 요구 - VOA 한국어 홈페이지",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLa19fejVpVERyYlVjck51Y0ExQ0xwdGNlM1BEN2M2UTN3WlM1VWxhSlZwR1FQTWJnQXlMenJmSG9SNDNRc1kzVnJ5c29zWmNZ0gFTQVVfeXFMT1Btb2g5UTFlQlc1TDU5TWoyX1piZE95R1FlZ2hJMWd0d3lLWUtweWlrOUhVbVJKSUpxeVpFVWhEZThjazFrQTN0M01CUThOYnYtSTg?oc=5"
+      "text": "[AI 응답 실패] [밤사이 해외뉴스 영상] 엔비디아 칩 밀수 의혹 놓고 러트닉·베선트 책임 공방 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PdElmcE9zb205ZklOTHVSbEJLc2xMNDZGdDZuWW5NVjNOWTE0ck9hYVFYWjUzaUlGaDY2eDV5Z1RkY0dqOWVwc19IWDF1Nk5JcURtcll4aTR4Zw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 메리츠證 \"코스피 급락은 글로벌 반도체주 재평가 여파\" - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1cUFrTVFXOHFzWnQ3NTNPTEpiWHFVUVpGV3dNSW94YnJIbXVvZmwtUWxhbmdFREcwbWdpWjFoLUp0dk9zUFZLbGt5Q1ZEamVtQU13YnFUWWU1MVdMVG5kWmlrMkwyQ040Q2YwSm95bWQ?oc=5"
+      "text": "[AI 응답 실패] 코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5"
     },
     {
-      "text": "[AI 응답 실패] “아듀, 아시아나”…38년 역사 접고 ‘통합 대한항공’ - KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16V2ttcGJwdE14aEdVSlVySDcxN1RUQWFPWE14cHJveU9TY29lMzNPYUNaRzNuakx0WGlRdEEyZEVSTnFSemhfWmpzcGJUb1E5VTVPakF6VS02RkRLcDhDUXB4Y3A0QQ?oc=5"
+      "text": "[AI 응답 실패] 미 상원 이어 하원도 중국차 금지법 가결‥트럼프 서명 여부 주목 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KRlBOUEZkWE5aTXpRSlVhZjNHeC13XzRzZ0ktNDMwQnJWLVVYcXc2ZHJYN1ZJS0FfeVZEc0dGQjdEOUg2VmRJajRhQURhMnZYRjlOci0xOTd0bUJDU2RvenNaRThBVk5EUU85by1TM2NCN3RKWVHSAXZBVV95cUxQbk1GTUNZN3dzM3l0UWRwcGs1cWRoeE1pWGZna0RRb3JGS085MTVTbHZYc2U0eFl5c2c0cVdnN2FycVM1cmZ1Rl9hVktHVWVCYVdlYk9FdjBDd1VWcUNoeVE0eF9fSjhlbWY2NEZyakNtTXc1cVNR?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 마이크론·애플, 美 메모리 반도체 생산 협력…85억달러 규모 계약 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00dEdSUEJDallWUVhDelVqTWE3T08zRmk4aXRrb3pINVdYT1dmVjM3eEJETWRQQnVRaHpHUFFYN3VtVTBLUzlaVkhpc0w0TnpzTTFKMGxkLTNIYnd4R0RxMnJWQTUzaEoxTzlEc0lXTm0?oc=5"
+      "text": "[AI 응답 실패] 마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것” - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ES3NZbkxEQnlCTGJGcW9HX0xZVmxXSlA1ZnE3dG1kTWk4QVN5WHpZNDJYVFVvVWxiRFdrM0ViMjFZOXFISEh2WVlqYWVQbC1oR0tjc1FKMDZTMFd5d1QyQ01lRVg5MktTQ3U1c21ncXBudw?oc=5"
+      "text": "[AI 응답 실패] 뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑ - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9feXpHb3d2WGlEbEVtT1VtRnF3S0M5c25xZFluTUd2NmRGUVdCdnFPREM4dnhXaWdVVmNwVWJQZ1lTRng5M2JFWXlkZERnOTBQWHFrMjlZcVJVd0XSAWBBVV95cUxOUktEQnZ5cW5kQVVnMTB5ek5NQ3JQVXhheWU2NWllc0hEdGtnRnJKM1dZTEM1YVJURE1FTzc5Z2p6QTdTRlBnTHhnRjJlWXE3MjNRWU9hYzdkM3FjUmN3NW0?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 겨울 밤하늘 수놓은 쌍둥이자리 유성우-Xinhua - 신화망",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JMnlYaU1RVko5b3VVZDFnRUo2RXhqSEs3eVZsRmJpMU5ZNlEtUzY5MFhlSnQ4X0c2ZHY2MEZpYW9FcG9KcWdncWxlYXIwdnF5VHdOLTUtYjJKSG55RlpHZ2cwWTRpSG9xdXFxMUZoT2d3TTRu?oc=5"
+      "text": "[AI 응답 실패] [우주칼럼] 착륙선 없이 하늘에서 떨어져 날아간다…NASA 화성 헬기 3대 '스카이폴', 풍동시험 첫 관문 통과 - 뉴스스페이스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NM0lQeE1xeTJpYVJ5cFlfM2R1OVZ4MmRXU0tqSk1yWFlJTUg1QUhSWFZEZllqVzJQM2djNzU3dGdWX3BZdV9ldEdqbXRZUXpLa1dqenpoQ1d2d1lycElCeQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] [사이테크+] \"126억년 전 초기 우주서 원시은하 발견…최초 별 형성 단서\" - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tRGNZYWdpS0tyZzY0aWhUUGVmTGNueWF6ZWV5akFGLW00QVVNNVNZQlRtdHZsWG1ndzlqd2R1NXZ4UXY5MllyQThsQ2lfc0pURlE?oc=5"
+      "text": "[AI 응답 실패] 태양 질량 100배 블랙홀 존재…'우주 신호' 100건 추가발견 - 사이언스타임즈",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkdDdUNUQ2h4SU1OR1BuTlJlV1pwUlQxOHNSWGRWTTNrSmJYTl9uXzRla0FOQWdaSnBnMHpBM2h2bkhMMTJxazRHd095VGI0NHcwS2xaZGZRVFdNUk82NjhFYlAzektrSjFNLVNrUDBURzdreUQzeDFYdHlpdWo2OEY2REtpc0R6ampUb2hydw?oc=5"
     }
   ],
   "english_opic": "영어 표현 데이터를 불러오지 못했습니다.",
   "japanese_sjpt": "일어 표현 데이터를 불러오지 못했습니다.",
   "tech_papers": {
-    "summary": "논문 트렌드 요약 데이터 생성 실패",
-    "papers": [
-      {
-        "title": "Disorder-induced localization of exciton polarons in doped two-dimensional semiconductors",
-        "link": "http://arxiv.org/abs/2612.24827v1"
-      },
-      {
-        "title": "Computational cost reduction strategies for all-electron fully self-consistent $GW$ in molecules and solids",
-        "link": "http://arxiv.org/abs/2612.24632v1"
-      },
-      {
-        "title": "Dish Metrology for the HIRAX Radio Interferometer",
-        "link": "http://arxiv.org/abs/2612.24494v1"
-      },
-      {
-        "title": "Rethinking the amplified spontaneous emission threshold in semiconductor thin films",
-        "link": "http://arxiv.org/abs/2612.24453v1"
-      },
-      {
-        "title": "Quantum Chaos as a Probe of Operator Spectra",
-        "link": "http://arxiv.org/abs/2612.24254v1"
-      },
-      {
-        "title": "Laser light supersolids",
-        "link": "http://arxiv.org/abs/2612.24205v1"
-      },
-      {
-        "title": "Information bounds on private quantum sensing",
-        "link": "http://arxiv.org/abs/2612.24142v1"
-      },
-      {
-        "title": "Harvesting Epsilon-Near-Zero Hyperbolicity of Anisotropic Crystals at Extreme Ultraviolet Frequencies",
-        "link": "http://arxiv.org/abs/2612.24021v1"
-      },
-      {
-        "title": "Bloch oscillations and correlation revivals of high-dimensionally entangled particles",
-        "link": "http://arxiv.org/abs/2612.23518v1"
-      },
-      {
-        "title": "Two-dimensional coherent spectroscopy of semiconductor Rydberg excitons",
-        "link": "http://arxiv.org/abs/2612.23377v1"
-      },
-      {
-        "title": "Semiclassical thermal phase diagram of interacting Wigner molecules",
-        "link": "http://arxiv.org/abs/2612.23177v1"
-      },
-      {
-        "title": "Decoupled numerical modeling of cloud-to-crystal Doppler cooling in Paul traps",
-        "link": "http://arxiv.org/abs/2612.22857v1"
-      },
-      {
-        "title": "Test-Beam Performance of Monolithic PicoAD Sensors Irradiated with Protons up to $1\\times10^{16}$ n$_{\\rm eq}$/cm$^2$",
-        "link": "http://arxiv.org/abs/2612.22843v1"
-      },
-      {
-        "title": "The computational cost of learning quantum processes",
-        "link": "http://arxiv.org/abs/2612.22786v1"
-      },
-      {
-        "title": "SI-traceable, packaged photonic thermometer",
-        "link": "http://arxiv.org/abs/2612.22784v1"
-      },
-      {
-        "title": "THz pulse shaping in tunable GaAs-based Fabry-Perot resonator",
-        "link": "http://arxiv.org/abs/2612.22403v1"
-      },
-      {
-        "title": "Chirality without polarity: symmetry-driven second-order optical responses between penta-B$_2$P polymorphs",
-        "link": "http://arxiv.org/abs/2612.22386v1"
-      },
-      {
-        "title": "Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects",
-        "link": "http://arxiv.org/abs/2612.22245v1"
-      },
-      {
-        "title": "THz waveform manipulation through adjustable Fano-like interference in photo-excited gallium arsenide",
-        "link": "http://arxiv.org/abs/2612.21920v1"
-      },
-      {
-        "title": "Frequency-referenced small-angle generator with sub-nanoradian resolution",
-        "link": "http://arxiv.org/abs/2612.21538v1"
-      }
-    ]
+    "summary": "논문 데이터를 불러오지 못했습니다.",
+    "papers": []
   }
 }
