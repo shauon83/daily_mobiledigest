@@ -1,147 +1,147 @@
 {
-  "last_updated": "2026-12-21 09:52:05",
+  "last_updated": "2026-12-22 11:58:16",
   "stocks": {
     "삼성전자": {
-      "price": 179200.0,
-      "change_pct": 0.62,
+      "price": 180800.0,
+      "change_pct": -2.59,
       "trend_5d": [
-        171700.0,
         174000.0,
         179000.0,
         178100.0,
-        179200.0
+        185600.0,
+        180800.0
       ]
     },
     "SK하이닉스": {
-      "price": 1222000.0,
-      "change_pct": -0.24,
+      "price": 1193000.0,
+      "change_pct": -4.33,
       "trend_5d": [
-        1155000.0,
         1176000.0,
         1224000.0,
         1225000.0,
-        1222000.0
+        1247000.0,
+        1193000.0
       ]
     },
     "Micron": {
-      "price": 806.37,
-      "change_pct": -6.22,
+      "price": 800.0,
+      "change_pct": -0.79,
       "trend_5d": [
-        739.65,
         743.26,
         801.79,
         859.81,
-        806.37
+        806.37,
+        800.0
       ]
     },
     "TSMC": {
-      "price": 355.06,
-      "change_pct": -0.56,
+      "price": 358.04,
+      "change_pct": 0.84,
       "trend_5d": [
-        323.2,
         317.41,
         333.4,
         357.07,
-        355.06
+        355.06,
+        358.04
       ]
     },
     "NVIDIA": {
-      "price": 141.22,
-      "change_pct": 2.5,
+      "price": 141.44,
+      "change_pct": 0.16,
       "trend_5d": [
-        123.62,
         119.22,
         123.28,
         137.77,
-        141.22
+        141.22,
+        141.44
       ]
     }
   },
   "exchange_rates": {
-    "USD/KRW": 1337.66,
+    "USD/KRW": 1339.58,
     "JPY/KRW": 8.26,
-    "EUR/KRW": 1429.2
+    "EUR/KRW": 1430.3
   },
   "news": [
     {
-      "text": "[AI 응답 실패] ‘대법원장 탄핵심판’ 심리 본격화…“신속·공정 재판 할 것” - KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45QkRFQnhzRGJsWF9feEwzWkJjVXlYOUpKb3RUUUpjZU5iUWNDbHF6UDNzVHEzMjB6dVdCWWkxTTdVRm9femQ5Wm5vXzJFeUpRZGJ6LXVRczlKYTA?oc=5"
+      "text": "[AI 응답 실패] 연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBncS1MMGFWbkYzM2dmM1RrSHNYQWx1b3QyM3MwNDdJYU5obW5hb0NQZmxQWDBVbnBqMFdmclJmczg2MEVkeFY2MTFCY2lTbWc2S18xSzhsZXhJczdydnZKTUlIaDIwVEZ3QXM4U0FCNFl2UQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진” - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
+      "text": "[AI 응답 실패] 국힘 한-미 정상회담 ‘성적표’ 비판…이 대통령 “국익 부합 못 해” - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUFMxVTUxWVFtT1M1MlkySmpneENXblhWeDV2dVhsbU5udV9Lclp4aVNDb2ItdFg5VlpObkRnaVRhVXJSZHItZDZWdElQaGt5TU8zMmR4YnI4TTBKOWZPajViYzkwWEdqWGUw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터] - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5"
+      "text": "[AI 응답 실패] 김민석 ‘성장통’ 발언 해명 “우리가 새로 경험하는 문제라는 의미” - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XaWc2V0VxYzB4M2pLWXBnSnlqMUZMQ21uLUhtZDNvRHJ0MFFiVnRxeWdzaGxIMzNwR01aX0pkRTNvbVppUHVqSnhXRnhiT09yYWV5dERSWmRGdi1lZFM2VEtHem5MY180Sml1azgzTjF0NFpR?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 또 트럼프 청구서 “무역적자 지속땐 주한미군 떠나야 할 것” - 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlc2xlMHl2T2tldlRFMnJQUEJvVHZuZU9qcU9sbzhrS0J5NDhHNlhXV2xUdERjam93RjdOcWJpYnlnaVlkMDFhdmVLS2dxQWxobllab0lxc1BQUXZnZU1NVVgxMkkxdkNJRGx0UmtlWVRrTjJmZm1B0gFmQVVfeXFMTlQ4dGpBeFMzLWVmcEIxSTRZT3YzSXJzNlFzd0pyZEFkRk1nQllOSldOQjE1RW1VVzdrMVByUUhwelc1X0ZsX01MQ0tsZlljcmItSlc4M2tEVFdIS1JTRk91ajBTcXNR?oc=5"
+      "text": "[AI 응답 실패] 조희대 대법원장 측 \"재판관 기피·직무정지 가처분, 29일 전 결론\" - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BeklwM1J4RnB5RkhqcmpucnhCcm5CNXJoM05xenJNV1IwYWI3RmpJd05xTTJVdk9NV0pYTVRxS0NwODdrVjZKTGJ3TG9TM2tTdjl3LW9leFluSXR1bElpR18yN3hzMzl5NHVtN1ZEcTNXZFNldVliUdIBeEFVX3lxTE5WTC1VYkJoMldELWtYNGRsdXduaFJSd05FYS0xdm9tRW1XcGV2Wk1GcXBtTE9zRDZ3SHZOSGpBRFpOekptdGN4c3FkRnVEeEpuZzV4aTNpdkxjSzFqT3BEX3RvSzlNYmJNYzZhUkxISEZPcmk0R1JXdw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 역풍에 당황한 與 \"탄핵은 민주주의 성장통\" - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjZNU3cxemVsRkJ4Wmw1b25HMWRPRDdmMkhla1p1REliRkhaWXJxYk95Tm9kTFh3N3V3QlFMQmlfVVNfRzFNNVFSR2UyaHZpN2NXQW9BT0NZWkxyblIyRFBHazFaV1JqODhDcnEwMHVvNUFRRF8xNzBrbXRpdVIwVjJEUXFacF9yZmd4SV9TblQ?oc=5"
+      "text": "[AI 응답 실패] 울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상” - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 이 대통령, 5박9일 미국·페루 순방 마치고 귀국… 한준호 불참 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxX21NRk9hdDZwelI4UHBWRldudVRJRmlsOU9Ud2p1eFZDVjV4X0dNMVo2ZXg1YXh0ZWRMWUpIUGliblJkSnBVUmhGWEpvNGduVXE4ZklSaUphelByd1FuQzZ2VThfVERnUi00?oc=5"
+      "text": "[AI 응답 실패] 주간 국정 지지율 첫 20%대···여 원로들 “한준호 정리 필요, 오기로 가면 안돼” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T2FqOEV3RUViNUc2Rl9BQjBYUHpDdVV4NWR1ZHFKOUVTdUdFZ1lVYkJnRmdWVkFGRnJqMDkyY3NNTGpXMmFPT0lPeGpHdXRsTTI1NmtWM2dnZ9IBX0FVX3lxTFBHb0ZZVExtNm5pc21aUU9OQllOS2ZGZzl2ZmUwNTB0S1YxNlFMRTZSY1FUZmVlUy0yOW5RVFlCTndTakpLU2F2c0ZEc3VjdnBfRllkaXhtbVJ0dzVQQWhv?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 강원 출근길 영하권 추위…빙판길 안전 유의 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DWkVoOTVuVm9Xc3FCSjBsTGducHdFWWMwMUM0alRENnBTSWRicDJQSVlfbDAxVmZPRUxwcFRGMHhUYl9ER0pHWExMSjdZUkk3S2RzOFN1c09Bc1nSAWBBVV95cUxQbkdoUnJLWUpvUmhQcGw2YUZhaUt2RmQ4VG9SOWRyZDFPZ28xYTZtUkM3dm1yZWk4MUwyRjg3cnFRbm9jTjV2b2FYb3ZhZzNrek9qUHNYRlFuc25vMVFlZE4?oc=5"
+      "text": "[AI 응답 실패] 트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자” - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNak4yWVJhZGh3bDVHemtEeWFxSkJnWXNsUHljUkRnUFVYdEJmOUQtM0tEbko2TFFjd3RmNGR3MDl1OExpcS1oT0RJc1B0SWNwRExqVnAwTlpMNnk5SkhTSVFpRHRidlpITkQ1NWh4SVhRUlVFU1dId3pZX1VtUEd1bERFaFhCWkpGX1RDSzJFR1BmUQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 김민석 \"반도체 초과세수 활용해 국민소득 늘릴 특단 대책 필요\" - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wWFdtS1lmMk05cjJMWVFER1RxTll1TVQ3S2J3Rm9qUnZLRVNzWjdZRFdfTVZDRnBTcU44Um03cmk5dEpYMGNwajJYTEcxcGlvNTZQOHBsd0YxS3IzaC1iUThDZjZlWkZBVkF4YWxEa3F2TE1JSUFNUXJB0gF6QVVfeXFMUDkzdllYd2J1cm51SkJLdnRsSlZEdGg3NGVyaGswNzNyY0NSeThEMGdzWjBUcUs1ZW9sVnc2UUtxc3ljU0h6WFlXM2wwd1BmZUtjWjR3TkE1WDd2RnpIcldvSmdycm5zTmVuQUdVVjBGLU9PQzFEWE5Ucnc?oc=5"
+      "text": "[AI 응답 실패] 국민의힘 전직 의원들 “내부 갈등 봉합해야 이재명 정권과 싸워 이겨” - KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZE1NZWxvcmhPZzJPVEhFOVpkR1pEVjVBYnlzTWNoWGo5aWdhQXB2RlM3U1pkWnh0dm5LdVZVZXlTQ0FjYWxBU1lmOWtMWlp1c24wTi1Pc3NoVEE?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 국힘 전 대표들 “사당화 끝내야”…장동혁 “흙탕물 넣을 순 없어” - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IQ2ExSWJBUzZqRFgwNkppRU9sR1ZRazUyQkNiLVAta1ZMUWNrblREWmozVlVfRVVldl9CZkFYR1hwN1h5a19RWVlfRzVYdUlnQkpSWVo1MjZvOVpFSWxXdVoxQWloNFYwc2c?oc=5"
+      "text": "[AI 응답 실패] 캄보디아 마약왕·수백억원 스캠 등 한 달 동안 초국가범죄 피의자 146명 송환 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KRV9IblRWZ25CZ01uQlZTM3NNVExlOW1nNnk3U3FMMDYteTNTdkNIS1V6NmpqWjRnVjZIRHFoVnBRZTN4UFFQOUd4eXd4bV9KSWM4QjVhclhaa1ZrWngwRTkwXzA1SE5ydjJ6cWdNWU1NZjJCY3hCddIBeEFVX3lxTFBzczRTQlZNRlV3a0RiVG94QW90LUl1WDdsRDBjN3ZGdGM4eXdrdmZMSThDN1p5X0c3SEpXSmhkV3MzVkhUUGU0TW5KZXB6MlhrVTZIbU52UWk0a3Z0bjVzSVIwTjMzSF9kZ1BHb1NlQlFwLVRISGVuXw?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 경주 토함산 15.1㎝ 눈…대구·경북 눈비 모두 그쳐 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDLWoyWGJfbUl1amgzd21tVkZYSmdYWVNmaXpIOEd5U2VIWmhubFVKZC01czQ1Ykh3c0JNM0l0TUJ2X3pobGl5dmw0cFVPbl9LeGlCcVZUM3g4TDjSAWBBVV95cUxPTzNrTlJIb0dnNE9HMEVjUVdBVkhON3VfYVpZM3FZVjJucUlWOG5GQXNqMXl2UDhEd2xVWEgxekNMcFBjUGJOMFVGa0xTZ18tUHp3QUxPNWhNZjBFeldmVC0?oc=5"
+      "text": "[AI 응답 실패] 靑, '美 주병기 교체 요구설'에 \"전혀 사실 아냐‥시정 요구\" - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pVC1vcTdSRmpuMFhlU0xoS2REaHBxSDdHWU5FZXpsc3NUc2dqczkzNTlWWWZpWTJLMzUxQ1RCVW9JWGpXWlh6Wl9HX2wwd1U4RnFPWjd4VEVtVHZnZHNuUFFCT2Z0YzVrTE9RQ29zSWFNQTY2LVREQUtR0gF6QVVfeXFMTXc2bWJjVEtpbFVPZ29UUTJLM0lvakhKcTZFMzZfX3l6WGNlbG1lck5NS3ZFMUZGbV9aV0oydUJDejFIMmlSZEF1T09WcWJCVm9LalZxa1AyTlJGSUpVMjAwbzk1YmpUU1RkNWtHQTNEN1lESGVBeHMxZUE?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 美 정보당국, 세르비아 탄약공장 폭발 배후로 러 군 정보기관 지목 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGOGJaeWNTQUV2M3RnRlhVT3ladGs1STV4aUxfVzROQi1NY3B6R0tzOVU1UzFZZXg0cEdGaFJwT3lkdmExYk9KX0x0NTNZMFF2cWREa0llUm9veURs?oc=5"
+      "text": "[AI 응답 실패] 네타냐후 \"美 없이도 이란 공습 준비…아이젠코트 총리가 취소\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ISHE1OFBwTWtpT1VWcHZENkV6dHhnWEZ3aGlBeHNUVFhYZ3RnTTdwWUtVVGI2Q084bHRpVWg3OE9uazBjbzRCTXVnZGhGdDBlMm92dERzWDlBeVXSAWBBVV95cUxPdF9HQW0wMEhSVUQ5RWRuVXFPZDBVYnktOGNLWlp0c2M4SncxUHd2RDBtUkhuanNZRHhHVjNUZjhhU2JNWHVmOUdxVXFJaTdYYWRHdzJibVZHTWxWRklPOEg?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 프랑스 생활비 시위 지속에 성탄절 대목 실종…쇼핑객 50% 급감 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uNXFhdGRNSDU0SFdwOTd6aEE1aTJkWlRBSUpfX0JkYVBNS3JHYVIzSWE5MzBYb1VHWFVWaGdPaVNVR0RLVlJpb0R1d2xqeENXWHJF?oc=5"
+      "text": "[AI 응답 실패] 우크라이나 공격으로 크림대교 철도 운행 전면 중단 - VOA 한국어 홈페이지",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Z3lsUHVvSm83TDd2cTlQVkFMWnZXRVZCNUdCRF9vWjhmbjF6eFM0M1dwYXZ6VFFtTGtRRlpmZ1Y0eTRDSWI4TVhaQ0h2UjV2SjNyWjBUVnc0SjF3eWU1ZjBBNG8wZ19l0gFrQVVfeXFMTzNnZVdlN0xMZ0tCblhmSnpuWDNRdVVDTzBXYmhMLWVtZk9xSHU1VHBteVFMa0JZcTQwV29PQW1qeDIwZ0lZb2ZCX0JIX0IwT0ZwNHdPRVdPS2dlQlNmdkpvUW9UdzlLZWg1VkU?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 이스라엘 폭력 시위 배후는 네타냐후 \"정부 무너뜨려라\" - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGJ1TFBEZkZtUFFzNXdtcnhlMktFX3R6M0NYUWhNc1FrR3FMTnFkWllpRXNYUGZ0QVBjUnZtVG5LYnlMRVViMDNjY0Z6RlZEdWNhNUNrcU9zNVdCUkQyamkwNmZIQzJpMVM5dTdjQVhmZlJjMGtkWVdKWV9zZ09ScG5lTWlOamdwYk5FMF9FMW1GTjExeFlQZDAxSGxfZw?oc=5"
+      "text": "[AI 응답 실패] 유엔 사무총장 선출 불발‥65년 만에 임시 수장 체제 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XeFhCckhVZTFydUpLYkFoak9BakxyMkJDS3V1dWlpZ2V0Q0hqZzRxbTA2Mm9iVWxmal9QZ0dMUEc4dHBkVHF0WmhlQzRCOTNsaGxjSDFsZEw2SGJRV1pCV09nbUxPN2xFdjNETkQ0TUx0OXh2Z3fSAXZBVV95cUxNX0Z4TE9adU5GUnRFbzd1RmxYd3M5U1BhcHRZbWl5Ti04VXE2OUh2NTRsNExmRmU0aEtIQ2d1Sk9BQ0RSWXA5SnhsbkQ4VTZLZjVEQ3hENWgzMDFDMjNqRklZYnRUbVd4NzNGQm5JYk0yOHJTRFBR?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\" - 연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVTJqWGFNa0w4Y1FfLUdTZXExN1MzdFhJcER0NHBhTEZCUkNsRzhYaGdwYlhjNVRSOXR2SlMycE9XRjJwT0Z4MFhab1JiTmhNY0RfRG1HLUVZTEtua1pzcV9waWJEV1k?oc=5"
+      "text": "[AI 응답 실패] 자메이카 살인사건율, 37년만에 최초 감소..연 500명 이하 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZeEZvODNLQ0FuaWpvWWRQdGNkUW9SS215Tks3YXFCTmxaVWxEWnl5d2kxQ2M0MTJlQ0V2aUVZTGFWcTFLbmVZWXh1RlA4TVpXZEdLdUFfbks4M3VTRC13QmFR?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 공공기관 지방 이전과 엔비디아 AI칩 수출통제까지 이시각 주요뉴스 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sUm5aOW1ucDJJbkhSNUZlb1NKSFBwWTk2YUFIMUh0M3J5MDkyMVhtUDlWNG0tSzJXemtiMTBsQS1JUEM0OXZVcDFIYlMtTnJYWWZHajh5QWN1dnM0WC1rcG1LYUhyWnk1NzZla1ZmX3PSAXRBVV95cUxOMExFOUdUXzRVem5QVE9KU01NZFMxUEVVSkdNTW9kOUZKUnc2X3VFM1YwaV9yQmZtQWhJQmhJLXRWWU5KX3BNcVBqbmlpamVrZ0kwSE9EMmsyVm1BV3FYNWR2SXotVS1Cd0V0NXY0eF9LQUFEcg?oc=5"
+      "text": "[AI 응답 실패] [2027 경제] 20조+α 국부펀드 하반기 투자 착수…서비스산업 육성 - KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZakl2cmVvNVgwNnpVYllzVlFKb216N3pPRElJbVh2TmhQaTlUb3BCall6NDJzMEVPTkxHSFZGaEx0dVgzaDFud2lzQ2xTWi1WRGFvekMyRUIyWWZ5TUpKeUhXZkVKaVNKRjdWMXJDRVJvQQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 이 대통령, ‘청와대 세종 안가나’ SNS 글에 “임기 내 옮길 것” - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyNEh6ZWwzbTBYNzJiS1FzY3MyeFl6Z1FNMndGRHdzM29kdjhzdTJFSENGdzdfcXpPZDhsamFCY3FBMk1KYkJZelB6cnJZX2NMbjQxQWpsTkR1RFdxYi1rYVozS0ZCU1F6bGc?oc=5"
+      "text": "[AI 응답 실패] 사라진 ‘OZ’의 흔적 찾는다… 32년 전 아시아나 탑승권까지 매물로 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVElIQlFDYnhmb0FwVE9hUUlWMHlDd19WY3lVSUE3MTMzQ3ZzREZ3eTZoVEpZNUp5OWltcEJJQjBDT0lRemZNUm1OUk9aUTVlem5sVXFmdmhwcWhFZEV6eWJZNlpvMDFUOWFsN21XQlQteE0wMEt1dzl6ejhpNXIwb25KMXBkVFpFbWfSAZ4BQVVfeXFMUDUtNjNhSjN6RUl2WG5GUURhMXdLS1NxZm8ydzJPdzNTSmhSengxNW9lWW9mNFJiVFJ6ZUhXUi1tVXJyWkRadHdTNGtyYjc3VW44cDN1VURTbDZsQndSVGUyUVNWaHVfb1NBWnZ3eWlGRlo0MEU3ekRGWDNsOC1iaFJaOXFBb2xHZzBzZnpZUktPbUpMNEFkaGE3WnVaZ3c?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 당정 \"정년연장 상생책 마련…공공기관 이전, 충분히 의견 청취\"(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrVDJBR21yS09LMElTLVg5OG1nN2REYnA3U3lMMXhfSWwwanlqemhXeVlKTXI5TmMtaTZFRzEwMEJvUWNMaThqYXdteGVObXFFY295a2pWc29jejTSAWBBVV95cUxQWi1teXg1UF9WVURkVk5XV05RQ2R4QW9xSkNzQXBfYTFmQV9DTmVIYjhlVjVEZUk4QmhkNHVzYjJOaTNHemRDUDRIQmtIbG1HNHFrUmdJTDVEN0llWjNZM00?oc=5"
+      "text": "[AI 응답 실패] [사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVk9oYm96XzNlWVBqVHp4dkZIeWpQa2VxdDZLR1FQTlBHcEY1OUJpaTlqZWlDeTJWWWVyeTg2WUZOUmEwLWJWSEN6a1FlN2xQMUdSaFZPSGNCdFY1VDJVbnVRYzJRVzNQbUVoQ1VVU3R2Rjd1WjA2NDR0U2hBZWJxYlFONi01UQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] 12월 1∼20일 수출 789억＄...올해 수출액 1조 천3백억＄ 돌파 - YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40RWxBdFBORnNZc3dHc2lUc29mTVp2dmF0M3Y1WTRKMlVIMWpjVlY4bF9NYjlnMjBvdHZUM2p5aXVsYl9XbmN4bk5oX25RWWQ0ZXVWazJ3VU1YR3VGOUE?oc=5"
+      "text": "[AI 응답 실패] 스페이스X, 美 어린이 920만명 '트럼프 계좌'에 주식 총 2주 배정 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWjRmLUFaVVZqend6SUtkVDN6dGxxczdfWFFEVGtsSGpCTlZFNUU5NjgwYnF2NVJhT2phSHR3UFBhRWJiMDF6Y1V0aW1oWUM0ZVhkVUF2ZWFmQlB0aHk5aU14V0p6dmFUUGdpLVMxU3g?oc=5"
     },
     {
-      "text": "[AI 응답 실패] [사이테크+] \"외계서 온 혜성 3I/ATLAS, 태양계 원시 운석과 구성물질 유사\" - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WemItMW9jZ0QzaDhwc0dhU0V3S1NuRWp5ajJJNFFkQjFtS1VnZnNtR1p1VlZqX1pqaXYxUENybXYxb1FSWmlFWXhNY0g0OFE2d0x6TXdpOVd4QjjSAWBBVV95cUxNRUNBWC1Rb1BCelV2Z0lNOEdheGctaDNVZjBqaHNncWE3YVE1bDBBNFM2N0RJTEIxMGNuOUkxZlNDV0ZLWXBKRHlHYi1vQUVETGFPV1pkak8ta0RvMVJUZng?oc=5"
+      "text": "[AI 응답 실패] AI는 당신의 키보드 소리로만 입력을 탈취한다 - AI 매터스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zRDFua2d1WndlVHhCRDBDYkMyZ0JRZUN0cHUwc2JMZlI5M3dhbi14VVFaMXg4SXlqV19DTTZDaGpHeTR1bUZEcUl3YVhLN2dKVE1TTQ?oc=5"
     },
     {
-      "text": "[AI 응답 실패] [숏폼뉴스] 달을 둘러싼 6만 킬로미터의 보이지 않는 울타리! - 기호일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ES1dOR0lEcFBvbFVLbG1IWVNlc0YzdUE2Zm9xd05KYUhZbjZjQi1acFVuOTB5LUg5MTZjUkhEN3ZZRER5V3AzMkN0cGE3cUpoNTVoTnNKeG5hMVVGZnlCdEJ3ODBtRTBubHNTVmp5MA?oc=5"
+      "text": "[AI 응답 실패] 애플, 표적 공격 악용 가능성 있는 제로데이 취약점 패치 - 토큰포스트",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TcXNGYjQzLUUzd09lZzREbVlwdGxjSGtDWGpGSklkcHpma04zRkhNLXVTVFp2cXlFaWpPMHQzNnBtemlBdlZqV2hpZExHWEh0ZnBBR0NJMzXSAV5BVV95cUxPUmJlT0hCczdJcDYxT2ZSY2p2TTBTS3E5QnZPaUVHNDR6dkd3dENoRjdLZ1dLR2FEYm1hZVU2a1dNMFJFXzJuMEdQRlJ4ZUFFYkVqODEyc1d4SENzT1d3?oc=5"
     }
   ],
   "english_opic": "영어 표현 데이터를 불러오지 못했습니다.",
@@ -149,6 +149,54 @@
   "tech_papers": {
     "summary": "논문 트렌드 요약 데이터 생성 실패",
     "papers": [
+      {
+        "title": "Antiferromagnetic skyrmions trap interlayer excitons at commensurate van der Waals interfaces",
+        "link": "http://arxiv.org/abs/2612.31626v1"
+      },
+      {
+        "title": "A Foundation Model for Time-Harmonic Electromagnetic Behavior",
+        "link": "http://arxiv.org/abs/2612.31575v1"
+      },
+      {
+        "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
+        "link": "http://arxiv.org/abs/2612.31347v1"
+      },
+      {
+        "title": "Beyond ideal proximity in hybrid nanostructures: a unified ballistic-diffusive description",
+        "link": "http://arxiv.org/abs/2612.31114v1"
+      },
+      {
+        "title": "Frame-based simulation of Lindblad dynamics via continuous-time Markov chains",
+        "link": "http://arxiv.org/abs/2612.30780v1"
+      },
+      {
+        "title": "Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology",
+        "link": "http://arxiv.org/abs/2612.30472v1"
+      },
+      {
+        "title": "Achieving picometric accuracy with the S-Dirac reconstruction method",
+        "link": "http://arxiv.org/abs/2612.30416v1"
+      },
+      {
+        "title": "Systematic Elimination of Sloppiness in Quantum Metrology",
+        "link": "http://arxiv.org/abs/2612.30143v1"
+      },
+      {
+        "title": "Extreme Ultraviolet Time-Domain Brillouin Scattering Enhanced by Intrinsic Nanostructuring",
+        "link": "http://arxiv.org/abs/2612.30052v1"
+      },
+      {
+        "title": "A machine-learned potential for charged defects in chalcogenide semiconductors",
+        "link": "http://arxiv.org/abs/2612.29862v1"
+      },
+      {
+        "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
+        "link": "http://arxiv.org/abs/2612.29668v1"
+      },
+      {
+        "title": "ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
+        "link": "http://arxiv.org/abs/2612.29634v1"
+      },
       {
         "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
         "link": "http://arxiv.org/abs/2612.29250v1"
@@ -180,54 +228,6 @@
       {
         "title": "Multiscale Binary Collision Approximation Simulators for Radiation Damage and Surface Evolution: Transferable Coupling Paradigms, Dense-Voxel-Free Microstructures, Spectral Topography, and Conservation-Driven Verification",
         "link": "http://arxiv.org/abs/2612.27811v1"
-      },
-      {
-        "title": "Semiconductor Lattice Quantum Electrodynamics with Topological Emitter-Photon Bound States",
-        "link": "http://arxiv.org/abs/2612.27790v1"
-      },
-      {
-        "title": "Yield-Aware I/O Planning for Hybrid-Bonded Chiplets",
-        "link": "http://arxiv.org/abs/2612.27558v1"
-      },
-      {
-        "title": "A proton spectrometer for high-repetition-rate inertial fusion energy experiments",
-        "link": "http://arxiv.org/abs/2612.27550v1"
-      },
-      {
-        "title": "Depth-resolved characterization of charge-cloud transport in a CdTe-Timepix3 detector for Compton imaging and gamma-ray polarimetry",
-        "link": "http://arxiv.org/abs/2612.27164v1"
-      },
-      {
-        "title": "Symmetric Barankin bounds in Gaussian quantum metrology",
-        "link": "http://arxiv.org/abs/2612.27008v1"
-      },
-      {
-        "title": "Learning Quantum Dot Arrays From Sets of Charge Stability Diagrams",
-        "link": "http://arxiv.org/abs/2612.26880v1"
-      },
-      {
-        "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
-        "link": "http://arxiv.org/abs/2612.27316v1"
-      },
-      {
-        "title": "Self-organized soliton crystals in exceptional-point semiconductor lasers",
-        "link": "http://arxiv.org/abs/2612.26723v1"
-      },
-      {
-        "title": "Metrological Characterization of Strong-to-Weak Spontaneous Symmetry Breaking",
-        "link": "http://arxiv.org/abs/2612.26716v1"
-      },
-      {
-        "title": "Exceptional points reshape nonlinear dynamics in multimode semiconductor lasers",
-        "link": "http://arxiv.org/abs/2612.26685v1"
-      },
-      {
-        "title": "Metrological rank of non-Gaussian quantum states",
-        "link": "http://arxiv.org/abs/2612.26613v1"
-      },
-      {
-        "title": "Traceable Calibration and Phase-Space Characterization of IQ-Modulated Coherent States",
-        "link": "http://arxiv.org/abs/2612.26589v1"
       }
     ]
   }
